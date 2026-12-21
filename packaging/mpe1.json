@@ -1,0 +1,209 @@
+{
+  "name": "My Emulators 2",
+  "id": "c9ff2c7b-1ceb-4c60-9293-f1240bd8e050",
+  "version": [
+    0,
+    3,
+    3,
+    999
+  ],
+  "author": "Brownard, Craige1; 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/MyEmulators2",
+  "forum_page": "https://forum.team-mediaportal.com/my-emulators-247/",
+  "description": "My Emulators 2 for MediaPortal 1.39: browse and launch PC games and emulated ROMs. Original plugin by Brownard and Craige1.",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "dist/MyEmulators2.dll",
+      "dest": "%Plugins%\\Windows\\MyEmulators2.dll"
+    },
+    {
+      "local": "External/SharpCompress.3.5.dll",
+      "dest": "%Plugins%\\Windows\\SharpCompress.3.5.dll"
+    },
+    {
+      "local": "language/Dutch.xml",
+      "dest": "%Language%\\Emulators2\\Dutch.xml"
+    },
+    {
+      "local": "language/English.xml",
+      "dest": "%Language%\\Emulators2\\English.xml"
+    },
+    {
+      "local": "language/German.xml",
+      "dest": "%Language%\\Emulators2\\German.xml"
+    },
+    {
+      "local": "language/Italiano.xml",
+      "dest": "%Language%\\Emulators2\\Italiano.xml"
+    },
+    {
+      "local": "Skin/Default/Emulators2.detailsview.xml",
+      "dest": "%Skin%\\Default\\Emulators2.detailsview.xml"
+    },
+    {
+      "local": "Skin/Default/Emulators2.facade.xml",
+      "dest": "%Skin%\\Default\\Emulators2.facade.xml"
+    },
+    {
+      "local": "Skin/Default/Emulators2.listview.xml",
+      "dest": "%Skin%\\Default\\Emulators2.listview.xml"
+    },
+    {
+      "local": "Skin/Default/Emulators2.xml",
+      "dest": "%Skin%\\Default\\Emulators2.xml"
+    },
+    {
+      "local": "Skin/Default/Media/Emulators2_Logo.png",
+      "dest": "%Skin%\\Default\\Media\\Emulators2_Logo.png"
+    },
+    {
+      "local": "Skin/Default/Media/Emulators2_favourite.png",
+      "dest": "%Skin%\\Default\\Media\\Emulators2_favourite.png"
+    },
+    {
+      "local": "Skin/Default/Media/Emulators2_goodmerge.png",
+      "dest": "%Skin%\\Default\\Media\\Emulators2_goodmerge.png"
+    },
+    {
+      "local": "Skin/Default/Media/hover_Emulators2.png",
+      "dest": "%Skin%\\Default\\Media\\hover_Emulators2.png"
+    },
+    {
+      "local": "Skin/DefaultWide/Emulators2.detailsview.xml",
+      "dest": "%Skin%\\DefaultWide\\Emulators2.detailsview.xml"
+    },
+    {
+      "local": "Skin/DefaultWide/Emulators2.facade.xml",
+      "dest": "%Skin%\\DefaultWide\\Emulators2.facade.xml"
+    },
+    {
+      "local": "Skin/DefaultWide/Emulators2.listview.xml",
+      "dest": "%Skin%\\DefaultWide\\Emulators2.listview.xml"
+    },
+    {
+      "local": "Skin/DefaultWide/Emulators2.xml",
+      "dest": "%Skin%\\DefaultWide\\Emulators2.xml"
+    },
+    {
+      "local": "Skin/DefaultWide/Media/Emulators2_Logo.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Emulators2_Logo.png"
+    },
+    {
+      "local": "Skin/DefaultWide/Media/Emulators2_favourite.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Emulators2_favourite.png"
+    },
+    {
+      "local": "Skin/DefaultWide/Media/Emulators2_goodmerge.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Emulators2_goodmerge.png"
+    },
+    {
+      "local": "Skin/DefaultWide/Media/hover_Emulators2.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\hover_Emulators2.png"
+    },
+    {
+      "local": "Skin/StreamedMP/Emulators2.coverflowview.xml",
+      "dest": "%Skin%\\StreamedMP\\Emulators2.coverflowview.xml"
+    },
+    {
+      "local": "Skin/StreamedMP/Emulators2.detailsview.xml",
+      "dest": "%Skin%\\StreamedMP\\Emulators2.detailsview.xml"
+    },
+    {
+      "local": "Skin/StreamedMP/Emulators2.facade.xml",
+      "dest": "%Skin%\\StreamedMP\\Emulators2.facade.xml"
+    },
+    {
+      "local": "Skin/StreamedMP/Emulators2.filmstripview.xml",
+      "dest": "%Skin%\\StreamedMP\\Emulators2.filmstripview.xml"
+    },
+    {
+      "local": "Skin/StreamedMP/Emulators2.listview.xml",
+      "dest": "%Skin%\\StreamedMP\\Emulators2.listview.xml"
+    },
+    {
+      "local": "Skin/StreamedMP/Emulators2.overlays.xml",
+      "dest": "%Skin%\\StreamedMP\\Emulators2.overlays.xml"
+    },
+    {
+      "local": "Skin/StreamedMP/Emulators2.thumbsview.xml",
+      "dest": "%Skin%\\StreamedMP\\Emulators2.thumbsview.xml"
+    },
+    {
+      "local": "Skin/StreamedMP/Emulators2.xml",
+      "dest": "%Skin%\\StreamedMP\\Emulators2.xml"
+    },
+    {
+      "local": "Skin/StreamedMP/Media/Emulators2_Logo.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Emulators2_Logo.png"
+    },
+    {
+      "local": "Skin/StreamedMP/Media/Emulators2_favourite.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Emulators2_favourite.png"
+    },
+    {
+      "local": "Skin/StreamedMP/Media/Emulators2_goodmerge.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\Emulators2_goodmerge.png"
+    },
+    {
+      "local": "Skin/Titan/Emulators2.background.xml",
+      "dest": "%Skin%\\Titan\\Emulators2.background.xml"
+    },
+    {
+      "local": "Skin/Titan/Emulators2.details.xml",
+      "dest": "%Skin%\\Titan\\Emulators2.details.xml"
+    },
+    {
+      "local": "Skin/Titan/Emulators2.facade.xml",
+      "dest": "%Skin%\\Titan\\Emulators2.facade.xml"
+    },
+    {
+      "local": "Skin/Titan/Emulators2.hiddenmenu.xml",
+      "dest": "%Skin%\\Titan\\Emulators2.hiddenmenu.xml"
+    },
+    {
+      "local": "Skin/Titan/Emulators2.views.xml",
+      "dest": "%Skin%\\Titan\\Emulators2.views.xml"
+    },
+    {
+      "local": "Skin/Titan/Emulators2.xml",
+      "dest": "%Skin%\\Titan\\Emulators2.xml"
+    },
+    {
+      "local": "Skin/Titan/Media/icon_emulators.png",
+      "dest": "%Skin%\\Titan\\Media\\icon_emulators.png"
+    },
+    {
+      "local": "Skin/Common/Emulators2.dummy.xml",
+      "dest": "%Skin%\\Default\\Emulators2.dummy.xml"
+    },
+    {
+      "local": "Skin/Common/Emulators2_Fanart.jpg",
+      "dest": "%Skin%\\Default\\Media\\Emulators2_Fanart.jpg"
+    },
+    {
+      "local": "Skin/Common/Emulators2.dummy.xml",
+      "dest": "%Skin%\\DefaultWide\\Emulators2.dummy.xml"
+    },
+    {
+      "local": "Skin/Common/Emulators2_Fanart.jpg",
+      "dest": "%Skin%\\DefaultWide\\Media\\Emulators2_Fanart.jpg"
+    },
+    {
+      "local": "Skin/Common/Emulators2.dummy.xml",
+      "dest": "%Skin%\\StreamedMP\\Emulators2.dummy.xml"
+    },
+    {
+      "local": "Skin/Common/Emulators2_Fanart.jpg",
+      "dest": "%Skin%\\StreamedMP\\Media\\Emulators2_Fanart.jpg"
+    },
+    {
+      "local": "Skin/Common/Emulators2.dummy.xml",
+      "dest": "%Skin%\\Titan\\Emulators2.dummy.xml"
+    },
+    {
+      "local": "Skin/Common/Emulators2_Fanart.jpg",
+      "dest": "%Skin%\\Titan\\Media\\Emulators2_Fanart.jpg"
+    }
+  ]
+}
