@@ -1,5 +1,13 @@
 # My Emulators 2 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/brownard/MyEmulators2
+- Original author(s): Brownard, Craige1
+- Licence: No explicit licence file; copyright remains with the original authors.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of **My Emulators 2** (0.3.x by Brownard and Craige1) to
 MediaPortal 1.39, x86 and x64. The plugin browses local PC games and emulator
 ROM collections, imports titles and metadata, and launches emulators.
